@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip",
+  "mirrors": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip",
+    "https://ghproxy.net/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip"
+  ],
+  "sha256": "e96a02128060473a5d20e0605cec6be7289136709440625e9163749d78ed4bec",
+  "size": 12816566,
+  "notes": "v1.1.0 更新：\n1. 更新源迁移到 GitHub，新增多条下载线路自动切换，国内网络更稳定；\n2. 安装包下载新增 SHA256 完整性校验，防止下载不完整或文件被改动；\n3. 修复批量挂件搜索进度数字不显示、搜索越久越慢的问题；\n4. 滚动删期回测参数与挂件页联动，修复默认明细文件未勾选等问题；\n5. 开奖记录香港/新澳分开保存，关闭软件重开后仍保留；\n6. 首次运行可试用 30 天，到期需激活（联系方式 QQ：9118452）。",
+  "force": false
+}
