@@ -1,8 +1,13 @@
 {
   "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip",
+  "url": "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@v1.1.0/gs-tool-v1.1.0.zip",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip",
+    "https://gcore.jsdelivr.net/gh/lin1985a/gs-update@v1.1.0/gs-tool-v1.1.0.zip",
+    "https://testingcf.jsdelivr.net/gh/lin1985a/gs-update@v1.1.0/gs-tool-v1.1.0.zip",
+    "https://fastly.jsdelivr.net/gh/lin1985a/gs-update@v1.1.0/gs-tool-v1.1.0.zip",
+    "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@main/gs-tool-v1.1.0.zip",
+    "https://gh-proxy.com/https://github.com/lin1985a/gs-update/releases/download/v1.1.0/gs-tool-v1.1.0.zip",
+    "https://ghproxy.net/https://github.com/lin1985a/gs-update/releases/download/v1.1.0/gs-tool-v1.1.0.zip",
     "https://ghproxy.net/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.0.zip"
   ],
   "sha256": "e96a02128060473a5d20e0605cec6be7289136709440625e9163749d78ed4bec",
