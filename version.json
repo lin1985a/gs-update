@@ -1,17 +1,17 @@
 {
-  "version": "1.1.1",
-  "url": "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@v1.1.1/gs-tool-v1.1.1.zip",
+  "version": "1.1.2",
+  "url": "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@v1.1.2/gs-tool-v1.1.2.zip",
   "mirrors": [
-    "https://gcore.jsdelivr.net/gh/lin1985a/gs-update@v1.1.1/gs-tool-v1.1.1.zip",
-    "https://testingcf.jsdelivr.net/gh/lin1985a/gs-update@v1.1.1/gs-tool-v1.1.1.zip",
-    "https://fastly.jsdelivr.net/gh/lin1985a/gs-update@v1.1.1/gs-tool-v1.1.1.zip",
-    "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@main/gs-tool-v1.1.1.zip",
-    "https://gh-proxy.com/https://github.com/lin1985a/gs-update/releases/download/v1.1.1/gs-tool-v1.1.1.zip",
-    "https://ghproxy.net/https://github.com/lin1985a/gs-update/releases/download/v1.1.1/gs-tool-v1.1.1.zip",
-    "https://ghproxy.net/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.1.zip"
+    "https://gcore.jsdelivr.net/gh/lin1985a/gs-update@v1.1.2/gs-tool-v1.1.2.zip",
+    "https://testingcf.jsdelivr.net/gh/lin1985a/gs-update@v1.1.2/gs-tool-v1.1.2.zip",
+    "https://fastly.jsdelivr.net/gh/lin1985a/gs-update@v1.1.2/gs-tool-v1.1.2.zip",
+    "https://cdn.jsdelivr.net/gh/lin1985a/gs-update@main/gs-tool-v1.1.2.zip",
+    "https://gh-proxy.com/https://github.com/lin1985a/gs-update/releases/download/v1.1.2/gs-tool-v1.1.2.zip",
+    "https://ghproxy.net/https://github.com/lin1985a/gs-update/releases/download/v1.1.2/gs-tool-v1.1.2.zip",
+    "https://ghproxy.net/https://raw.githubusercontent.com/lin1985a/gs-update/main/gs-tool-v1.1.2.zip"
   ],
-  "sha256": "975a83791496a7118037f378091817da05875df4e3436566a9721645de89f8e9",
-  "size": 12819412,
-  "notes": "v1.1.1 更新：\n1. 下载新增弱网保护：某条线路连接停滞、速度过慢或超时会自动切换下一条，不再长时间卡住；\n2. 更新源迁移到 GitHub 并接入国内 CDN（jsDelivr），多线路自动切换，国内下载更稳定；\n3. 安装包下载新增 SHA256 完整性校验，防止下载不完整或文件被改动；\n4. 修复批量挂件搜索进度数字不显示、搜索越久越慢的问题；\n5. 滚动删期回测参数与挂件页联动，修复默认明细文件未勾选等问题；\n6. 开奖记录香港/新澳分开保存，关闭软件重开后仍保留；\n7. 首次运行可试用 30 天，到期需激活（联系方式 QQ：9118452）。",
+  "sha256": "08d424ef6f5b6704a2c3171659b5d930844b9baa78e73301a69785916fdfe745",
+  "size": 12818198,
+  "notes": "v1.1.2 更新：\n1. 检查更新改为多线路并发竞速，最快线路先响应，弱网下不再长时间等待；\n2. 下载新增弱网保护：某条线路停滞、速度过慢或超时会自动切换下一条；\n3. 更新源接入 GitHub 并配合国内 CDN（jsDelivr），多线路自动切换；\n4. 安装包下载新增 SHA256 完整性校验，防止下载不完整或文件被改动；\n5. 修复批量挂件搜索进度数字不显示、搜索越久越慢；滚动删期参数与挂件页联动；\n6. 开奖记录香港/新澳分开保存，关闭软件重开后仍保留；\n7. 首次运行可试用 30 天，到期需激活（联系方式 QQ：9118452）。",
   "force": false
 }
